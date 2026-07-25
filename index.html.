@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VideoEditing Academy</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,Helvetica,sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#0b1220;
+color:#fff;
+line-height:1.6;
+}
+
+header{
+background:linear-gradient(135deg,#0d6efd,#00b4ff);
+padding:80px 20px;
+text-align:center;
+}
+
+header h1{
+font-size:55px;
+}
+
+header p{
+font-size:22px;
+margin-top:15px;
+}
+
+nav{
+background:#111827;
+padding:18px;
+position:sticky;
+top:0;
+}
+
+nav ul{
+display:flex;
+justify-content:center;
+list-style:none;
+gap:30px;
+flex-wrap:wrap;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-weight:bold;
+}
+
+.hero{
+padding:80px 20px;
+text-align:center;
+}
+
+.hero h2{
+font-size:45px;
+margin-bottom:20px;
+}
+
+.hero p{
+max-width:800px;
+margin:auto;
+font-size:20px;
+}
+
+.button{
+display:inline-block;
+margin-top:35px;
+padding:15px 35px;
+background:#0d6efd;
+color:white;
+text-decoration:none;
+border-radius:10px;
+font-size:18px;
+}
+
+section{
+padding:70px 20px;
+}
+
+h2{
+text-align:center;
+margin-bottom:40px;
+font-size:38px;
+}
+
+.grid{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:25px;
+}
+
+.card{
+background:#1e293b;
+padding:30px;
+border-radius:15px;
+width:320px;
+text-align:center;
+}
+
+.price{
+font-size:45px;
+color:#00ff99;
+margin:20px 0;
+font-weight:bold;
+}
+
+.pay{
+display:block;
+background:#00b386;
+padding:15px;
+margin-top:20px;
+color:white;
+text-decoration:none;
+border-radius:10px;
+font-size:18px;
+}
+
+.teacher{
+max-width:900px;
+margin:auto;
+text-align:center;
+font-size:20px;
+}
+
+.review{
+background:#111827;
+padding:20px;
+border-radius:10px;
+width:300px;
+}
+
+.faq{
+max-width:900px;
+margin:auto;
+}
+
+.faq h3{
+margin-top:25px;
+color:#00b4ff;
+}
+
+.contact{
+text-align:center;
+}
+
+footer{
+background:#111827;
+padding:40px;
+text-align:center;
+margin-top:40px;
+}
+
+@media(max-width:700px){
+
+header h1{
+font-size:38px;
+}
+
+.hero h2{
+font-size:32px;
+}
+
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>🎬 VideoEditing Academy</h1>
+
+<p>Professional Online Video Editing Classes</p>
+
+</header>
+
+<nav>
+
+<ul>
+
+<li><a href="#about">About</a></li>
+
+<li><a href="#courses">Courses</a></li>
+
+<li><a href="#pricing">Pricing</a></li>
+
+<li><a href="#reviews">Reviews</a></li>
+
+<li><a href="#faq">FAQ</a></li>
+
+<li><a href="#contact">Contact</a></li>
+
+</ul>
+
+</nav>
+
+<section class="hero">
+
+<h2>Become a Professional Video Editor</h2>
+
+<p>
+
+Learn editing from beginner to advanced.
+
+Master CapCut, Premiere Pro, DaVinci Resolve,
+After Effects, YouTube editing, TikTok editing,
+color grading, cinematic effects, sound design,
+transitions and much more.
+
+</p>
+
+<a href="#pricing" class="button">Join Today</a>
+
+</section>
+
+<section id="about">
+
+<h2>Why Choose Us?</h2>
+
+<div class="teacher">
+
+✔ Beginner Friendly<br><br>
+
+✔ Weekly New Lessons<br><br>
+
+✔ Downloadable Resources<br><br>
+
+✔ Learn At Your Own Pace<br><br>
+
+✔ Lifetime Skills For Freelancing & YouTube
+
+</div>
+
+</section>
+
+<section id="courses">
+
+<h2>Courses</h2>
+
+<div class="grid">
+
+<div class="card">
+
+<h3>Beginner Editing</h3>
+
+<p>
+
+Learn cutting, trimming,
+exporting and basic editing.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Professional Editing</h3>
+
+<p>
+
+Advanced transitions,
+motion graphics,
+effects and sound.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>YouTube & Social Media</h3>
+
+<p>
+
+Create viral videos for
+YouTube, TikTok,
+Instagram and Facebook.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="pricing">
+
+<h2>Membership Plans</h2>
+
+<div class="grid">
+
+<div class="card">
+
+<h3>Monthly</h3>
+
+<div class="price">$15</div>
+
+<p>Unlimited access for one month.</p>
+
+<a class="pay" href="https://wise.com/pay/me/zorican19" target="_blank">
+
+Pay with Wise
+
+</a>
+
+</div>
+
+<div class="card">
+
+<h3>5 Months</h3>
+
+<div class="price">$55</div>
+
+<p>Best value for committed students.</p>
+
+<a class="pay" href="https://wise.com/pay/me/zorican19" target="_blank">
+
+Pay with Wise
+
+</a>
+
+</div>
+
+<div class="card">
+
+<h3>1 Year</h3>
+
+<div class="price">$120</div>
+
+<p>Unlimited learning for one year.</p>
+
+<a class="pay" href="https://wise.com/pay/me/zorican19" target="_blank">
+
+Pay with Wise
+
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="reviews">
+
+<h2>Student Reviews</h2>
+
+<div class="grid">
+
+<div class="review">
+
+⭐⭐⭐⭐⭐
+
+<p>
+
+"I learned professional editing in just a few weeks."
+
+</p>
+
+<b>- Alex</b>
+
+</div>
+
+<div class="review">
+
+⭐⭐⭐⭐⭐
+
+<p>
+
+"Excellent lessons and easy to follow."
+
+</p>
+
+<b>- Sarah</b>
+
+</div>
+
+<div class="review">
+
+⭐⭐⭐⭐⭐
+
+<p>
+
+"I started getting freelance clients after taking these classes."
+
+</p>
+
+<b>- Daniel</b>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="faq">
+
+<h2>Frequently Asked Questions</h2>
+
+<div class="faq">
+
+<h3>How do I join?</h3>
+
+<p>
+
+Choose a plan and pay securely through Wise.
+
+</p>
+
+<h3>How do I receive access?</h3>
+
+<p>
+
+After completing your payment, email your payment confirmation to:
+
+<b>joegoldberggoldberg902@gmail.com</b>
+
+Your account will be activated after your payment is verified.
+
+</p>
+
+<h3>Can I cancel?</h3>
+
+<p>
+
+You can choose not to renew when your subscription ends.
+
+</p>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2>Contact</h2>
+
+<div class="contact">
+
+<h3>Email</h3>
+
+<p>
+
+joegoldberggoldberg902@gmail.com
+
+</p>
+
+<br>
+
+<h3>Wise Payments</h3>
+
+<a class="pay"
+
+href="https://wise.com/pay/me/zorican19"
+
+target="_blank">
+
+Pay Securely with Wise
+
+</a>
+
+</div>
+
+</section>
+
+<footer>
+
+<h2>VideoEditing Academy</h2>
+
+<p>
+
+Professional Online Video Editing Classes
+
+</p>
+
+<br>
+
+<p>
+
+© 2026 VideoEditing Academy
+
+</p>
+
+</footer>
+
+</body>
+
+</html>
